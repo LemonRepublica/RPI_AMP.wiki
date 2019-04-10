@@ -4,7 +4,7 @@ Welcome to the RPI_AMP wiki!
 ## Main Content
 [Summary](https://github.com/tmpabc/certainbreath/wiki/Further-reading)  
 [Functions](https://github.com/tmpabc/certainbreath/wiki/Further-reading)  
-[Work Flow](https://github.com/tmpabc/certainbreath/wiki/Further-reading)  
+[Work Flow](https://github.com/LemonRepublica/RPI_AMP/blob/master/resources/images/workflow.png)  
 ### Electronics
 ### Hardware
 ### Software
