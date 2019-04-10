@@ -8,3 +8,7 @@ Welcome to the RPI_AMP wiki!
 ### Electronics
 ### Hardware
 ### Software
+### Conclusion
+### Quick Links
+[video]()
+### Reference
