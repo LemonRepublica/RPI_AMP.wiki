@@ -5,8 +5,8 @@ Welcome to the RPI_AMP wiki!
 [Summary](https://github.com/LemonRepublica/RPI_AMP/wiki/SUMMARY)  
 [Functions](https://github.com/LemonRepublica/RPI_AMP/wiki/Functions)  
 [Work Flow](https://github.com/LemonRepublica/RPI_AMP/blob/master/resources/images/workflow.png)  
-### Electronics
 ### Hardware
+[PCB](https://github.com/LemonRepublica/RPI_AMP/wiki/PCB)  
 ### Software
 ### Conclusion
 ### Quick Links
