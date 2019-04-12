@@ -10,5 +10,5 @@ Welcome to the RPI_AMP wiki!
 ### Software
 ### Conclusion
 ### Quick Links
-[video]()
+[Video-First-Test](https://youtu.be/Or1FA4tJWyk)
 ### Reference
