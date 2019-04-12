@@ -8,6 +8,8 @@ Welcome to the RPI_AMP wiki!
 ### Hardware
 [PCB](https://github.com/LemonRepublica/RPI_AMP/wiki/PCB)  
 ### Software
+[Main Code]()
+[GUI Code]()
 ### Conclusion
 ### Quick Links
 [Video-First-Test](https://youtu.be/Or1FA4tJWyk)
