@@ -15,4 +15,5 @@ Welcome to the RPI_AMP wiki!
 ### Quick Links
 [Video-First-Test](https://youtu.be/Or1FA4tJWyk)
 ### Reference
-[Delay](https://www.uegeek.com/180708-make-noise-10.html)
+[Delay](https://www.uegeek.com/180708-make-noise-10.html)  
+[Reverberation](https://www.wikiwand.com/en/Reverberation)
