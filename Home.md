@@ -13,7 +13,8 @@ Welcome to the RPI_AMP wiki!
 [GUI Code](https://github.com/LemonRepublica/RPI_AMP/wiki/GUI-Code)
 ### Conclusion
 ### Quick Links
-[Video-First-Test](https://youtu.be/Or1FA4tJWyk)
+[Video-First-Test](https://youtu.be/Or1FA4tJWyk)  
+[Video-Second-Test](https://www.youtube.com/watch?v=wtC8RktlwYI)
 ### Reference
 [Delay](https://www.uegeek.com/180708-make-noise-10.html)  
 [Reverberation](https://www.wikiwand.com/en/Reverberation)
