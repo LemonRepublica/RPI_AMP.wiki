@@ -11,7 +11,8 @@ Welcome to the RPI_AMP wiki!
 ### Software
 [Software Design](https://github.com/LemonRepublica/RPI_AMP/wiki/Software-Desgin)  
 [Main Code]()  
-[GUI Code](https://github.com/LemonRepublica/RPI_AMP/wiki/GUI-Code)
+[GUI Code](https://github.com/LemonRepublica/RPI_AMP/wiki/GUI-Code)  
+[Software Installation]()
 ### Conclusion
 ### Quick Links
 [Video-First-Test](https://youtu.be/Or1FA4tJWyk)  
