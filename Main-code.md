@@ -1,10 +1,10 @@
 In main codes, we design four different function in order to achieve effects we wanted to get.Here are the core algorithms .  
 
 ## Distortion:
-if (input_signal > 2047 + distortion_gain)
-    input_signal= 2047 + distortion_gain;
-if (input_signal < 2047 - distortion_gain)
-    input_signal= 2047 - distortion_gain;
+**if (input_signal > 2047 + distortion_gain)**
+    **input_signal= 2047 + distortion_gain;**
+**if (input_signal < 2047 - distortion_gain)**
+    **input_signal= 2047 - distortion_gain;**
 
 The distortion is simulating the analog saturation distortion. Two thresholds are set to flatten the signal.
 It will sound like the 60's fuzzy power-amp distortion.
