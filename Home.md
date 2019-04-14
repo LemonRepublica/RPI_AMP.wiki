@@ -28,4 +28,5 @@ In this page, you could find everything about the project includes ,hardware, so
 [Final Test](https://www.youtube.com/watch?v=QiRcfnutxOk)
 ### Reference
 [Delay](https://www.uegeek.com/180708-make-noise-10.html)  
-[Reverberation](https://www.wikiwand.com/en/Reverberation)
+[Reverberation](https://www.wikiwand.com/en/Reverberation)  
+[Qt](https://www.qt.io/what-is-qt/?utm_campaign=Navigation%202019&utm_source=megamenu)
