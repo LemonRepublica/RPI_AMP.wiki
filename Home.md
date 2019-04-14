@@ -17,6 +17,10 @@ In this page, you could find everything about the project includes ,hardware, so
 [GUI Code](https://github.com/LemonRepublica/RPI_AMP/wiki/GUI-Code)  
 [Software Installation](https://github.com/LemonRepublica/RPI_AMP/wiki/Software-Installation)
 ### Conclusion
+1.	More bits of ADC may lead to better sound quality. We used 10 bits ADC at the beginning however there is much unexpected distortion even if we rise the reference voltage of the op-amp and set the Vdd of ADC at 5V. When we changed it to 12 bits ADC the sound is much better. More details of the signal remain. 
+2.	When applying a GUI, the main program should not read the GUI every sequence or the speed of the project will slow down, and the output then can not be considered as “sound”. 
+3.	It may be better to build a middle layer between the GUI and the main program. That will not affect the running speed of the program and the signal is real-time.
+
 ### Quick Links
 [Video-First-Test](https://youtu.be/Or1FA4tJWyk)  
 [Video-Second-Test](https://www.youtube.com/watch?v=wtC8RktlwYI)  
