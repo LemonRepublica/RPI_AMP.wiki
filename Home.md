@@ -1,6 +1,7 @@
 Welcome to the RPI_AMP wiki!
 ## Introduction  
 The RPI_AMP is an open source project and we hope to provide a portable and convenient device for music lovers ,especially for Guitar lovers.In this project ,you could change the effect of the output and choose different function.Here are four functions ,which are delay , distortion, reverb and EQ.
+In this page, you could find everything about the project includes ,hardware, software and lists of materials .If you want to reproduce this project ,you must love the page.Of course, if you meet any question ,please contact with us .
 
 ## Main Content
 [Summary](https://github.com/LemonRepublica/RPI_AMP/wiki/SUMMARY)  
