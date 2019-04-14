@@ -2,7 +2,7 @@
 BCM2835
 You can download the newest BCM2835 from the website below:
 (http://www.airspayce.com/mikem/bcm2835/)
-(please download the versions after 1.57)
+(please download the versions after 1.56)
 
 ## Run 
 1. Download the main code  
