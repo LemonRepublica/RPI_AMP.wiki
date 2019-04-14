@@ -6,7 +6,7 @@ In this page, you could find everything about the project includes ,hardware, so
 ## Main Content
 [Summary](https://github.com/LemonRepublica/RPI_AMP/wiki/SUMMARY)  
 [Functions](https://github.com/LemonRepublica/RPI_AMP/wiki/Functions)  
-[Work Flow](https://github.com/LemonRepublica/RPI_AMP/blob/master/resources/images/workflow.png)  
+[Work Flow](https://github.com/LemonRepublica/RPI_AMP/wiki/Workflow)  
 ### Hardware
 [PCB](https://github.com/LemonRepublica/RPI_AMP/wiki/PCB)  
 ### Software
