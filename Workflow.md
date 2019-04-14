@@ -1,1 +1,1 @@
-# WORK FLOW 
+![Workflow](https://github.com/LemonRepublica/RPI_AMP/blob/master/resource/images/workflow.png)# WORK FLOW 
