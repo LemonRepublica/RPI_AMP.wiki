@@ -10,6 +10,7 @@ Wenjun Li is mainly responsible for the debugging of hardware circuit design and
 The entire project is assigned according to the different strengths of the members to achieve the desired functionality as much as possible.
 
 # System overview  
+![System Overview](https://github.com/LemonRepublica/RPI_AMP/blob/master/Media/images/IMG_5538.JPG)
 
 
 
