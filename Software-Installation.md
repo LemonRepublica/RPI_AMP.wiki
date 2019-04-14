@@ -1,11 +1,16 @@
 ## Prerequisties
 BCM2835
+You can download the newest BCM2835 from the website below:
+(http://www.airspayce.com/mikem/bcm2835/)
 
 ## Run 
 1. Download the main code  
-   Here is the link  [Main code](https://github.com/LemonRepublica/RPI_AMP/tree/master/code/Main)
+   Here is the link  [Main code]
+(https://github.com/LemonRepublica/RPI_AMP/tree/master/code/Main)
 
-1. Cd the main code folder
+2. Cd to the main code folder
 
-1. sudo ./Button
+3. make
+
+4. sudo ./Button
 
