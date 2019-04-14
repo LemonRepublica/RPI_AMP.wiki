@@ -1,5 +1,6 @@
 Welcome to the RPI_AMP wiki!
 ## Introduction
+![Delay](resource/images/Delay.png)
 [1](https://github.com/tmpabc/certainbreath/wiki/Further-reading)
 ## Main Content
 [Summary](https://github.com/LemonRepublica/RPI_AMP/wiki/SUMMARY)  
