@@ -13,7 +13,7 @@ In this page, you could find everything about the project includes ,hardware, so
 [PCB](https://github.com/LemonRepublica/RPI_AMP/wiki/PCB)  
 ### Software
 [Software Design](https://github.com/LemonRepublica/RPI_AMP/wiki/Software-Desgin)  
-[Main Code]()  
+[Main Code](https://github.com/LemonRepublica/RPI_AMP/wiki/Main-code)  
 [GUI Code](https://github.com/LemonRepublica/RPI_AMP/wiki/GUI-Code)  
 [Software Installation](https://github.com/LemonRepublica/RPI_AMP/wiki/Software-Installation)
 ### Conclusion
