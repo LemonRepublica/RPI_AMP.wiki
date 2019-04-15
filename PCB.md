@@ -13,7 +13,7 @@ The propose of output board is to transform the impulse from the PWM to playable
 The power board is aim at remove the possible noise from the power output of raspberry pi. Some analog low-pass filters are applied. There is also a voltage dividing circuit to provide the 1.6v reference voltage for the input amplified circuit.
 ![Power](https://github.com/LemonRepublica/RPI_AMP/blob/master/resource/images/power.png)
 ![Power_back](https://github.com/LemonRepublica/RPI_AMP/blob/master/resource/images/powerback.png)
-![Power_all](https://github.com/LemonRepublica/RPI_AMP/blob/master/resource/images/power_all.pdf)
+https://github.com/LemonRepublica/RPI_AMP/blob/master/resource/images/power_all.pdf
 
 #Build your PCBs!
 If you are interest in building your own RPI_AMP, the EAGLE PCB file is here:
