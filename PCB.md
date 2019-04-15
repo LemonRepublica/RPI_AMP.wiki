@@ -14,5 +14,5 @@ The power board is aim at remove the possible noise from the power output of ras
 
 #Build your PCBs!
 If you are interest in building your own RPI_AMP, the EAGLE PCB file is here:
-https://github.com/LemonRepublica/RPI_AMP/blob/master/resource/hareware
+https://github.com/LemonRepublica/RPI_AMP/blob/master/resource/hardware
 
